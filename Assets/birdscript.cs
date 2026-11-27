@@ -41,7 +41,7 @@ public class birdscript : MonoBehaviour
         }
        if (tapped && BirdIsAlive )
         {
-            myRigidbody.velocity = Vector2.up * flapstrength;
+            myRigidbody.linearVelocity = Vector2.up * flapstrength;
 
           wingSFX = GetComponent<AudioSource>();
             wingSFX.Play();

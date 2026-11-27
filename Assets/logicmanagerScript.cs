@@ -148,7 +148,7 @@ public class logicmanagerScript : MonoBehaviour
         //gameovercheck = 0;
         birdScript.BirdIsAlive = true;
         Rigidbody2D rb = bird.GetComponent<Rigidbody2D>();
-        rb.velocity = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
         rb.gravityScale = 10f;
         rb.position = Vector2.zero;
         pipespawner.SetActive(true);
