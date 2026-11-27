@@ -427,7 +427,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   birdscript: {fileID: 0}
-  delay: 1
+  delay: 1.1
   timer1: 0
   wingup1: {fileID: 331145714}
   wingdown1: {fileID: 1332753852}
@@ -3713,6 +3713,10 @@ PrefabInstance:
     - target: {fileID: 4457763515269222513, guid: 84788cfc6df647642a692023ec039c63, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4964341508376279511, guid: 84788cfc6df647642a692023ec039c63, type: 3}
+      propertyPath: delay
+      value: 1.1
       objectReference: {fileID: 0}
     - target: {fileID: 6853815030893300936, guid: 84788cfc6df647642a692023ec039c63, type: 3}
       propertyPath: m_Sprite
